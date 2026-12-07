@@ -1,0 +1,10 @@
+Variável,Descrição,Unidade,Domínio válido,Tipo
+Gestacoes,Número de gestações,Contagem,Inteiro ≥ 0,Quantitativa discreta
+Glicose,Glicose plasmática 2 h após teste oral de tolerância à glicose,mg/dL,> 0,Quantitativa contínua
+PressaoDiastolica,Pressão arterial diastólica,mmHg,> 0,Quantitativa contínua
+EspessuraPele,Espessura da dobra cutânea do tríceps,mm,> 0,Quantitativa contínua
+Insulina,Insulina sérica 2 h após o teste de glicose,µU/mL,> 0,Quantitativa contínua
+IMC,Índice de massa corporal (peso / altura²),kg/m²,> 0,Quantitativa contínua
+HistoricoFamiliar,Função de pedigree do diabetes (histórico familiar ponderado),Índice,> 0,Quantitativa contínua
+Idade,Idade da paciente,Anos,≥ 21,Quantitativa discreta
+Diabetes,Diagnóstico de diabetes (variável resposta),"0 = não, 1 = sim","{0, 1}",Qualitativa binária

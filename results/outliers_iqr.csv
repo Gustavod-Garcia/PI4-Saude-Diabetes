@@ -1,0 +1,9 @@
+variável,limite inferior,limite superior,mínimo,máximo,outliers (n),outliers (%)
+Gestacoes,-6.5,13.5,0.0,17.0,4,0.5
+Glicose,36.0,204.0,44.0,199.0,0,0.0
+PressaoDiastolica,40.0,104.0,24.0,122.0,14,1.9
+EspessuraPele,1.0,57.0,7.0,99.0,3,0.6
+Insulina,-94.38,360.62,14.0,846.0,24,6.1
+IMC,13.85,50.25,18.2,67.1,8,1.1
+HistoricoFamiliar,-0.33,1.2,0.078,2.42,29,3.8
+Idade,-1.5,66.5,21.0,81.0,9,1.2
