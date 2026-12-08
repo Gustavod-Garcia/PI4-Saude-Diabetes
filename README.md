@@ -39,7 +39,7 @@ Projeto Integrador Aplicado em Ciência de Dados e Inteligência Artificial IV
 ```bash
 git clone https://github.com/Gustavod-Garcia/PI4-Saude-Diabetes.git
 cd PI4-Saude-Diabetes
-pip install -r requirements.txt
+pip install -r requirements.txt jupyter
 
 # 1) Notebook (cerca de 2 minutos): abra notebooks/PI4_Diabetes.ipynb e rode "Restart & Run All"
 jupyter nbconvert --to notebook --execute --inplace notebooks/PI4_Diabetes.ipynb   # alternativa pela linha de comando
