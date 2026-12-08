@@ -3,6 +3,8 @@
 Projeto Integrador Aplicado em Ciência de Dados e Inteligência Artificial IV
 **Aluno:** Gustavo dos Santos Garcia (RA 242212004) · **Professora:** Simone de Araújo Góes Assis
 
+**🩺 Dashboard online:** https://pi4-saude-diabetes-p8j6igmyqnhwqhbf83ukze.streamlit.app/
+
 **Questão de pesquisa:** quais variáveis clínicas de rotina estão mais associadas ao diagnóstico de diabetes e com que desempenho um modelo de aprendizado de máquina identifica as pacientes com a doença?
 
 ## Resultados principais
@@ -50,11 +52,10 @@ streamlit run app.py     # abre em http://localhost:8501
 
 O dashboard lê os arquivos gerados pelo notebook (`models/` e `results/`), então os números são os mesmos do notebook e do artigo. Os artefatos já estão no repositório, e o dashboard funciona sem rodar o notebook antes.
 
-### Publicar o dashboard (opcional, grátis)
+### Dashboard publicado
 
-1. Acesse https://share.streamlit.io e entre com a conta do GitHub.
-2. Clique em **Create app**, escolha o repositório `Gustavod-Garcia/PI4-Saude-Diabetes`, branch `main` e arquivo `app.py`.
-3. Clique em **Deploy**. O link gerado pode ser entregue no Classroom.
+O dashboard está no Streamlit Community Cloud: https://pi4-saude-diabetes-p8j6igmyqnhwqhbf83ukze.streamlit.app/
+Cada envio para a branch `main` atualiza o app automaticamente.
 
 ## Método (resumo)
 

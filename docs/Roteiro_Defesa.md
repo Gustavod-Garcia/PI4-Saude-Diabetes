@@ -21,7 +21,7 @@ Use este roteiro para ensaiar a apresentação. Os números vêm de `results/res
 
 ## Demonstração do dashboard (2 minutos)
 
-1. Na raiz do repositório, rode `streamlit run app.py`.
+1. Abra https://pi4-saude-diabetes-p8j6igmyqnhwqhbf83ukze.streamlit.app/ (se a internet falhar, rode `streamlit run app.py` na raiz do repositório). Abra o link uns minutos antes: o app pode levar 30 segundos para "acordar".
 2. **Visão geral:** mova o filtro de idade para 40–81. A prevalência sobe de 34,9% para 52,2%.
 3. **Qualidade dos dados:** escolha Insulina e mostre o pico criado pela imputação, que justifica a análise de sensibilidade.
 4. **Modelos:** mova o limiar de 0,50 para 0,29 e mostre a matriz de confusão mudando (26 → 44 diabéticas detectadas).
