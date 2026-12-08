@@ -31,6 +31,8 @@ Projeto Integrador Aplicado em Ciência de Dados e Inteligência Artificial IV
 │   ├── P1_Relatorio_Parcial_Diabetes.docx
 │   ├── P1_Apresentacao_Diabetes.pptx
 │   ├── P2_Artigo_Cientifico_Diabetes.docx
+│   ├── P2_Artigo_Cientifico_Diabetes_com_capa.docx
+│   ├── pdf/                    # versões em PDF do relatório e das duas versões do artigo
 │   ├── P2_Apresentacao_Diabetes.pptx
 │   └── Roteiro_Defesa.md
 └── requirements.txt
